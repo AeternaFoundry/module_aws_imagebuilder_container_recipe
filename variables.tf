@@ -99,7 +99,7 @@ EOT
         contains(["DOCKER"], v.container_type)
       )
     ])
-    error_message = "must be one of: DOCKER"
+    error_message = "must be one of: \"DOCKER\""
   }
   validation {
     condition = alltrue([
@@ -139,7 +139,7 @@ EOT
         v.platform_override == null || (contains(["Linux", "Windows"], v.platform_override))
       )
     ])
-    error_message = "must be one of: Linux, Windows"
+    error_message = "must be one of: \"Linux\", \"Windows\""
   }
   validation {
     condition = alltrue([
@@ -147,7 +147,7 @@ EOT
         contains(["ECR"], v.target_repository.service)
       )
     ])
-    error_message = "must be one of: ECR"
+    error_message = "must be one of: \"ECR\""
   }
   validation {
     condition = alltrue([
